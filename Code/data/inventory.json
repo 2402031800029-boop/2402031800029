@@ -1,0 +1,38 @@
+[
+    {
+        "id": "TX-001",
+        "name": "Refurbished 850W Power Supply",
+        "price": 45.00,
+        "stock": 5
+    },
+    {
+        "id": "TX-002",
+        "name": "DDR4 RAM 16GB Stick",
+        "price": 30.00,
+        "stock": 12
+    },
+    {
+        "id": "TX-003",
+        "name": "SATA SSD 500GB",
+        "price": 25.00,
+        "stock": 8
+    },
+    {
+        "id": "TX-004",
+        "name": "Mechanical Keyboard (Red Switches)",
+        "price": 15.00,
+        "stock": 3
+    },
+    {
+        "id": "TX-005",
+        "name": "USB-C Hub - 7 in 1",
+        "price": 12.50,
+        "stock": 20
+    },
+    {
+        "id": "TX-006",
+        "name": "Thermal Paste (High Conductivity)",
+        "price": 5.00,
+        "stock": 50
+    }
+]
